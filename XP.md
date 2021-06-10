@@ -1,1 +1,5 @@
-* [臭鼬娘 ](https://www.skunkgirl.moe/)
+* [臭鼬娘 ](https://www.skunkgirl.moe/)  
+* [巨大爱好者](http://www.macrophiliafan.net/)  
+* [M系镜像](https://mirror.chromaso.net/)   
+* [恶魔六点后院社区](https://7.emowawa.com/)  
+* [恶魔六点最新地址发布页](http://www.emo15.com/)
