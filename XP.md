@@ -6,3 +6,4 @@
 * [唯爱足文学论坛](http://sz-dagong.com/)
 * [蔷薇后花园-变身小说原创,翻译,转载](https://houhuayuan.xyz/)  
 * [TS人生 – Half life is TS](http://halfts.com/)
+* [海角社区](https://hj61f.com/)
