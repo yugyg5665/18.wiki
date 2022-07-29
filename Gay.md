@@ -1,5 +1,6 @@
 # 小说
 1. [Boys Love Stories 男同志小說 ](http://hkgay.net/forumdisplay.php?fid=14)    
+1. [GayPad男男同志小說 ](https://g.gaypad.net/)
 1. [{同志小說} @ 少年誰不輕狂 :: 痞客邦 ::](https://w20415w.pixnet.net/blog/category/list/1943206)
 1. [男同志小說 | 風雪文學](https://fsnovel.com/category/gay-story/)
 # 论坛
